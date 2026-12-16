@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elijah Parkos</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="script.js"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="images/favicon/site.webmanifest">
+</head>
+<body>
+    <div class="wrapper">
+        <nav>
+            <div class="nav-background"></div>
+            <button id="tab1-btn">About</button>
+            <button id="tab2-btn">Skills</button>
+            <button id="tab3-btn">Projects</button>
+            <button id="tab4-btn">Resume</button>
+        </nav>
+
+        <div class="tab" id="tab1">
+            <h1>Elijah Parkos</h1>
+            <h3>Software Engineer & Interactive Systems Designer</h3>
+            <div class="about-summary">
+                <img src="images/ElijahHeadshot.jpg" class="headshot" draggable="false" alt="A professional photo of Elijah">
+                <h2>Hey, I'm Elijah! I'm studying computer science at the University of St. Thomas. I like to make and play video games!</h2>
+            </div>
+            <p class="about-paragraph">At the forefront of all my work is one thing: building responsive interactive systems. From designing web pages to making video games, I try to go beyond simply making something work. So many little design decisions go into each and every app we use on a daily basis. While I love problem solving with the logic behind a system, my background in tutoring and philosophy gives me the communication skills and empathy needed to put the user's experience first.</p>
+        </div>
+
+        <div class="tab" id="tab2">
+            <h1>Skills</h1>
+            <div class="skills-grid">
+                <h2>Programming Languages</h2>
+                <ul class="skills-list">
+                    <li>JavaScript</li>
+                    <li>HTML & CSS</li>
+                    <li>Python</li>
+                    <li>SQL</li>
+                </ul>
+                <h2>Frameworks & Libraries</h2>
+                <ul class="skills-list">
+                    <li>Svelte</li>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>PyQt6</li>
+                </ul>
+                <h2>Tools, Databases, & Engines</h2>
+                <ul class="skills-list">
+                    <li>GitHub</li>
+                    <li>SQL Server</li>
+                    <li>MongoDB</li>
+                    <li>Godot</li>
+                </ul>
+                <h2>Professional Competencies</h2>
+                <ul class="skills-list">
+                    <li>Problem Solving</li>
+                    <li>Adaptability</li>
+                    <li>Communication</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="tab" id="tab3">
+            <h1>Projects & Experiences</h1>
+            <div class="card-container">
+                
+                <div class="card" role="button" tabindex="0">
+                    <h1 class="card-title">Day in the Life</h1>
+                    <p class="card-body">Semester-long project for Senior Capstone (CISC 480).</p>
+                    <p class="card-expand">⤢</p>
+
+                    <div class="expandable-content">
+                        <div class="card-body">
+                            <p class="keywords">Keywords: Front-End Development, Web Accessibility, Team Collaboration, HTML, CSS, JavaScript</p>
+                            <div class="figure-and-description">
+                                <img src="images/DayInTheLifeScreenShot.png" class="card-figure" alt="Day in the Life title page">
+                                <p class="card-description">
+                                    The University of St. Thomas Office of Sustainability was looking for computer science students to create software projects that aid them in their goal of educating students on sustainability impact. Day in the Life is a front-end application (built using HTML, CSS, and JavaScript) with the goal of sustainability education. This game features 4 interactive paths which put users in the role of a St. Thomas student going about their day. Through reading story paths and selecting choices, players can relate to scenarios, understand their options, and get immediate feedback on their actions. At the end of their chosen story day, students receive a summary of their actions and their overall sustainability score.
+                                    <br><br>
+                                    Working within a four-person team, my role each sprint usually consisted of developing/refactoring code architecture, implementing visual design, or writing/reviewing story paths. To reduce friction for users, I prioritized web accessibility, clear communication, and simple design whenever possible. 
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="card" role="button" tabindex="0">
+                    <h1 class="card-title">Blorbos</h1>
+                    <p class="card-body">Game submission for TommieJam Spring 2026.</p>
+                    <p class="card-expand">⤢</p>
+
+                    <div class="expandable-content">
+                        <div class="card-body">
+                            <p class="keywords">Keywords: Game Design, Deadline, Collaboration, Pressure</p>
+                            <div class="figure-and-description">
+                                <img src="images/BlorbosScreenShot.png" class="card-figure" alt="Screenshot from Blorbos, showing one blorbo producing wood at a lumber mill">
+                                <ul class="card-description">
+                                    <li>Situation: In the Spring of 2026, the St. Thomas Department of Emerging Media hosted a game jam (a video game design and development competition). With a 1 week deadline to get the project done, I collaborated with a peer and close friend. I was responsible for all the coding and music for our game.</li>
+                                    <li>Obstacle: During the creation of Blorbos, I thought it would be cool to implement a dynamic music system that triggers one of the major events in the game. Everything worked perfectly fine in my local development environment. However, we didn't get a chance to test the game online before it was time to publish. When it was uploaded to Itch.io, that major event did not trigger. We didn't have enough time left to resubmit before the deadline.</li>
+                                    <li>Action: Rather than panicking, I immediately emailed the host of the jam. I explained the issue and asked if it would be okay to resubmit before judging took place. I made an updated version that night.</li>
+                                    <li>Result: Thankfully, the host emailed me the following morning saying it was okay to quickly resubmit the project. Our patched version went on to win the $1,000 jury award. This experience taught me a very valuable lesson in testing in a production environment early. It also showed me that staying calm under pressure is extremely valuable. If I had panicked, I might not have had a fully updated version ready to upload the next morning.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" role="button" tabindex="0">
+                    <h1 class="card-title">CoffeeScript Caf&eacute;</h1>
+                    <p class="card-body">Final project for Web Development (CISC 375).</p>
+                    <p class="card-expand">⤢</p>
+    
+                    <div class="expandable-content">
+                        <div class="card-body">
+                            <p class="keywords">Keywords: Full-Stack Development, Web Accessibility, Collaboration</p>
+                            <div class="figure-and-description">
+                                <img src="images/CoffeeScriptScreenShot.png" class="card-figure" alt="Screenshot from the cafe order management system showing the online menu">
+                                <ul class="card-description">
+                                    <li>What we did: For the final project in Web Development, my group developed a full-stack caf&eacute; order management system using HTML/CSS, JavaScript, Express, and MongoDB. While working, we tried our best to keep web accessibility in mind: making sure that the whole website was navigable via keyboard, ensuring proper color contrast for readability, etc.</li>
+                                    <li>What went wrong: Because we hadn't taken the time to walk through our codebase together, several teammates struggled to keep up and meaningfully contribute to the project. As the complexity of the code grew, more and more fell on me to complete. The last night before it was due, I had to pull an all-nighter because I could tell that it wasn't going to get done otherwise.</li>
+                                    <li>What I learned: Without a development team that's all on the same page about the code, proper collaboration is impossible. Since this project, I have been trying my best to keep all my teammates informed about the code that I implement. Holding regular in-person meetings during the development of Day in the Life has made the process of sharing work and updating the entire team incredibly easy.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" role="button" tabindex="0">
+                    <h1 class="card-title">Justice According to Deliberative Relativism</h1>
+                    <p class="card-body">Final paper for Philosophies of Social Justice (PHIL 231).</p>
+                    <p class="card-expand">⤢</p>
+                
+                    <div class="expandable-content">
+                        <div class="card-body">
+                            <p class="keywords">Keywords: Ethics, Social Justice, Critical Reflection</p>
+                            <div class="figure-and-description">
+                                <blockquote class="card-figure">"In this type of society, only the people being served injustice have the relativistic power to decide for themselves that they are being wronged. Upon realizing that they are in an oppressive relationship, like in any society, they must fight in order to achieve what they view as just." - (Justice According to Deliberative Relativism, p. 3)</blockquote>
+                                <p class="card-description">Written as part of a class comparing different frameworks of social justice (liberalism, socialism, Catholic social doctrine, and critical theory), this paper proposes an original ethical framework. As the title suggests, it is called <span style="font-style: italic;">Deliberative Relativism</span>. Under this view, I suggest that a society should equally value the individual perspective of each member, formed by a unique combination of culture, education, lived experience, and core beliefs. Through a process of open dialogue and critical reflection, it is up to a society and its members to collaborate and agree upon what is just. Developing and defending this framework has helped build my communication skills, and continues to influence how I approach social justice, ethical concerns, and human agency. When developing software, keeping in mind that each user is a real human and that their experiences are equally valid to mine helps shape the way that I approach design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" role="button" tabindex="0">
+                    <h1 class="card-title">The Crucible</h1>
+                    <p class="card-body">A play put on by the UST Theater Club.</p>
+                    <p class="card-expand">⤢</p>
+
+                    <div class="expandable-content">
+                        <div class="card-body">
+                            <p class="keywords">Keywords: Feedback, Adaptability, Conflict</p>
+                            <div class="figure-and-description">
+                                <img src="images/CruciblePicture.jpg" class="card-figure" alt="A picture from UST Theater Club's production of the Crucible, showing Reverend Hale pleading with Elizabeth Proctor">
+                                <ul class="card-description">
+                                    <li>Situation: In my sophomore year, I participated in the UST Theater Club's production of The Crucible (I played Reverend Hale). After each rehearsal, the director would go through the notes she took and give us feedback.</li>
+                                    <li>Obstacle: A few times, the feedback she gave would conflict with something we were told before. Sometimes this was simply because she wanted to try something that didn't work out. Other times, it really didn't seem to have a rhyme or reason.</li>
+                                    <li>Action: Usually, when dealing with this type of feedback, I'd try to apply the most recent feedback first. On occasion, though, I would use my own judgement to decide which made more sense to me. If it was something important, I would discuss with the other actors or talk with the director about it.</li>
+                                    <li>Result: Although most of these issues were fairly small, every single one affected the end result. Paying attention to little details and making concrete decisions on them is important to me, even when most people wouldn't actually notice. Feedback won't always be clear or consistent, and this experience showed me that I need to always try my best to be adaptable to any situation that comes my way, even when that means interpreting conflicting information.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab" id="tab4">
+            <h1>Resume</h1> 
+            <h2>You can view or download my resume <a href="https://drive.google.com/file/d/1RrGIa4lbP_VHZbpROY_s-1ax4VB3mZEg/view" target="_blank">here</a>.</h2>   
+        </div>
+    </div>
+</div>
+</body>
+</html>
